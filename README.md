@@ -1,4 +1,4 @@
-[![Santiago's GitHub Banner](./assets/BannerV4.png)](https://www.santiagoquintanamoreno.com/)
+[![Santiago's GitHub Banner](./assets/BannerV5.png)](https://www.santiagoquintanamoreno.com/)
 
 <h1 align="center">Hello, I'm Santiago 👋</h1> 
 <p align="center">Backend & Cloud · Robotics · Embedded Systems · Avionics Software · WebDev · Full Stack</p> <div align="center"> 
